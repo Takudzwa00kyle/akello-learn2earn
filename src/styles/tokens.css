@@ -1,0 +1,65 @@
+@theme {
+  --spacing: 0.5rem;
+  --color-akello-primary: #103f35;
+  --color-akello-secondary: #147d70;
+  --color-akello-accent: #d5f478;
+  --color-akello-background: #f4f6f2;
+  --color-akello-surface: #ffffff;
+  --color-akello-text: #142d27;
+  --color-akello-muted: #60706a;
+  --color-akello-success: #16734b;
+  --color-akello-warning: #946200;
+  --color-akello-error: #c44040;
+  --color-akello-border: #e7ebe6;
+  --font-display: "Plus Jakarta Sans", Inter, "Segoe UI", sans-serif;
+  --font-sans: Inter, "Segoe UI", sans-serif;
+  --text-display: 3rem;
+  --text-display--line-height: 3.625rem;
+  --text-page-heading: 2rem;
+  --text-page-heading--line-height: 2.5rem;
+  --text-section-heading: 1.375rem;
+  --text-section-heading--line-height: 1.875rem;
+  --text-body: 0.875rem;
+  --text-body--line-height: 1.375rem;
+  --text-label: 0.6875rem;
+  --text-label--line-height: 1rem;
+  --text-financial: 2.25rem;
+  --text-financial--line-height: 2.75rem;
+  --text-button: 0.875rem;
+  --text-button--line-height: 1.25rem;
+  --radius-card: 0.75rem;
+  --radius-control: 0.5rem;
+  --shadow-card: 0 2px 8px rgb(20 45 39 / 5%);
+  --shadow-card-hover: 0 10px 28px rgb(20 45 39 / 9%);
+}
+
+:root {
+  color-scheme: light;
+  font-family: var(--font-sans);
+  color: #142d27;
+  background: #f4f6f2;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --primary: #103f35;
+  --secondary: #147d70;
+  --accent: #d5f478;
+  --background: #f4f6f2;
+  --surface: #ffffff;
+  --text-primary: #142d27;
+  --text-secondary: #60706a;
+  --success: #16734b;
+  --warning: #946200;
+  --error: #c44040;
+  --line: #e7ebe6;
+  --soft-green: #edf5ef;
+  --heading-font: var(--font-display);
+  --space-unit: 0.5rem;
+  --space-page: clamp(1rem, 3vw, 2.625rem);
+  --radius-control: 0.5rem;
+  --radius-card: 0.75rem;
+  --radius-panel: 1rem;
+  --shadow-card: 0 2px 8px rgb(20 45 39 / 5%);
+  --shadow-card-hover: 0 10px 28px rgb(20 45 39 / 9%);
+  --transition-standard: 180ms ease;
+}
